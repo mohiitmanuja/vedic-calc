@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vedic-calc"
+version = "0.1.0"
+description = "Small, MIT-licensed Vedic (sidereal) birth chart calculator: grahas, lagna, nakshatras, houses, Vimshottari dasha."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["astronomy-engine>=2.1"]
+keywords = ["astrology", "jyotish", "vedic", "nakshatra", "panchang"]
+
+[project.scripts]
+vedic-calc = "vedic_calc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

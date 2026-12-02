@@ -22,7 +22,7 @@ def test_sun_j2000_sidereal():
 
 
 def test_rahu_ketu_opposite():
-    t = to_astro_time(datetime(1992, 6, 13, 5, 30, tzinfo=IST))
+    t = to_astro_time(datetime(2010, 5, 5, 10, 0, tzinfo=IST))
     pos = {p.name: p.longitude for p in planet_positions(t)}
     assert (pos["Ketu"] - pos["Rahu"]) % 360 == pytest.approx(180)
 
